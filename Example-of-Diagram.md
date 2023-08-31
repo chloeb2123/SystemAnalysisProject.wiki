@@ -40,5 +40,5 @@ Here we list any items removed due to space restrictions and why they were ("not
 No other items were removed from the initial mockup.
 
 ***
+# Initial Class Diagram sketch
 
-<!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
