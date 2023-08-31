@@ -41,4 +41,5 @@ No other items were removed from the initial mockup.
 
 ***
 # Initial Class Diagram sketch
+https://github.com/chloeb2123/SystemAnalysisProject/blob/main/images/Class%20UML.jpg
 
