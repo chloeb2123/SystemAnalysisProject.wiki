@@ -43,3 +43,7 @@ No other items were removed from the initial mockup.
 # Initial Class Diagram sketch
 ![picture of Class UML diagram](https://github.com/chloeb2123/SystemAnalysisProject/blob/main/images/Class%20UML.jpg)
 
+1.	The classes I chose were student, person, courses, and faculty. All four of these classes relate to each other, university. The first class, person, I found all the functions that have a large array of meanings. Those functions can branch off to other classes.  When finding functions for the other three classes, student, courses, and faculty, I had to think more specifically. I had to think what information others would need to know about each class.
+2.	Breaking down a project into needed objects and functions helps with planning by covering all the essential components of the business, or project. You will find everything that you need to make the project successful and make the client happy. You may not use this method when you are updating the project. If all the classes and functions are created, then there is no need to update or fix them. 
+
+
