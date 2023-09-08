@@ -11,7 +11,7 @@
 Below is a draft sketch of the UI (wireframe mockup):
 <!-- We'll link to our diagram in the diagrams folder within our repository -->
 ![Wireframe for mobile app conversion](https://github.com/RequirementsEngineeringTemplate/System-Analysis-[Project/blob/main/diagrams/wireframe_example.jpg)]
-[Picture of Mid-Fidelity Wireframe] (https://github.com/chloeb2123/SystemAnalysisProject/blob/main/images/Mid%20App%20Wireframe.jpeg)
+![Picture of Mid-Fidelity App](https://github.com/chloeb2123/SystemAnalysisProject/blob/main/images/Mid%20App%20Wireframe.jpeg)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
